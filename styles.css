@@ -90,3 +90,4 @@ dialog label{display:block;margin:12px 0;font-weight:700;font-size:14px}dialog i
   .field{flex-direction:column}.field input{width:100%}
   .foot span{display:none}
 }
+@media (max-width:380px){.brand{padding:6px 10px 6px 8px}.brand .logo{font-size:20px}.tools button{padding:6px 6px;font-size:12px}#demoBadge{display:none}}
